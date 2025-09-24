@@ -1,5 +1,5 @@
 public class HelloWorld {
     public static void main(String[] args) {
-        System.out.println("feature result file");
+        System.out.println("feature attendance file");
     }
 }
